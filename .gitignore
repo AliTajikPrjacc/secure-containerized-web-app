@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+secrets/*
+!secrets/.gitkeep
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.log
+.vscode/

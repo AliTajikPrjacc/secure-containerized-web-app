@@ -1,0 +1,12 @@
+.git
+.gitignore
+app/venv
+app/.venv
+**/__pycache__
+*.pyc
+*.log
+.env
+.env.*
+secrets/
+docs/
+.vscode
