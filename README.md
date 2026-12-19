@@ -1,6 +1,11 @@
 # Secure Containerized Web App
 
+[![CI](https://github.com/AliTajikPrjacc/secure-containerized-web-app/actions/workflows/ci.yml/badge.svg)](https://github.com/AliTajikPrjacc/secure-containerized-web-app/actions/workflows/ci.yml)
+
 A hardened three-service Docker Compose stack: **NGINX** reverse proxy → **Flask** app served by **Gunicorn** → authenticated **Redis** with persistence. Built and run on a VM as a DevSecOps exercise in container hardening, secrets management, network segmentation and image vulnerability scanning.
+
+## Tech stack
+Docker Compose · NGINX · Flask · Gunicorn · Redis · Docker Scout
 
 ## Architecture
 
@@ -77,3 +82,8 @@ All three images were scanned with Docker Scout; full reports are in [`docs/`](d
 ├── secrets/              # local secret files (git-ignored, create your own)
 └── docs/                 # Docker Scout scan reports + remediation summary
 ```
+
+---
+
+**Author:** Ali Usman Tajik — software engineer (full-stack, AI/ML, DevSecOps), Mardan, Pakistan.  
+**Contact:** aliktajik@gmail.com · [LinkedIn](https://www.linkedin.com/in/ali-tajik-b6a3ba3aa) · [GitHub](https://github.com/AliTajikPrjacc)
